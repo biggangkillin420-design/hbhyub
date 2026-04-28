@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUNTER JACOBS MODS STORE</title>
+  <meta
+    name="description"
+    content="HUNTER JACOBS MODS STORE builds FiveM cars, MLOs, scripts, and QBCore packages."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="home-reference-body">
+  <div class="page-frame home-reference-frame">
+    <header class="site-header home-reference-header">
+      <a class="home-reference-brand" href="./index.html">
+        <img class="home-reference-logo" src="./assets/hjms-logo.png" alt="Hunter Jacobs Mods Store logo">
+      </a>
+
+      <nav class="site-nav home-reference-nav">
+        <a class="active" href="./index.html">Home</a>
+        <a href="./ai-studio.html">Generate</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./pricing.html">Pricing</a>
+        <a href="./server-hosting.html">Server Hosting</a>
+        <a class="home-reference-cta" href="./contact.html">Contact Me</a>
+      </nav>
+    </header>
+
+    <main class="page-shell home-reference-shell">
+      <section class="home-reference-hero reveal">
+        <p class="home-reference-kicker">FIVEM AI STUDIO</p>
+        <h1 class="home-reference-title">HUNTER JACOBS MODS STORE</h1>
+        <p class="home-reference-copy">
+          Generate FiveM scripts, car concepts, and custom MLO ideas from one clean AI workspace.
+        </p>
+      </section>
+
+      <section class="home-reference-studio reveal">
+        <div class="home-reference-panel">
+          <form class="home-reference-form" id="builder-form">
+            <div class="home-reference-toolbar">
+              <span class="home-reference-plus">+</span>
+              <span class="home-reference-spark">+</span>
+            </div>
+
+            <div class="home-reference-input-row">
+              <input
+                class="home-reference-input"
+                id="builder-prompt"
+                name="prompt"
+                type="text"
+                placeholder="Ask your FiveM AI to build a script, car, or MLO..."
+              >
+              <button class="home-reference-submit" type="submit" aria-label="Generate concept">&rarr;</button>
+            </div>
+
+            <div class="home-reference-chip-row" role="tablist" aria-label="Builder type">
+              <button class="home-reference-chip type-button active" data-type="scripts" type="button" role="tab" aria-selected="true">Create a script</button>
+              <button class="home-reference-chip type-button" data-type="cars" type="button" role="tab" aria-selected="false">Build a car</button>
+              <button class="home-reference-chip type-button" data-type="mlos" type="button" role="tab" aria-selected="false">Generate an MLO</button>
+              <button class="home-reference-chip ghost" id="load-sample" type="button">Load Example</button>
+            </div>
+
+            <p class="home-reference-status">Backend ready once your local server is running.</p>
+          </form>
+        </div>
+
+        <div class="home-reference-output">
+          <div class="output-header">
+            <p class="output-label">AI Output</p>
+            <div class="output-badges">
+              <span id="bot-badge">OpenAI Script Bot</span>
+              <span id="output-type">Scripts</span>
+            </div>
+          </div>
+          <div class="generated-preview" id="generated-preview" data-preview-kind="script">
+            <div class="generated-preview-scene">
+              <div class="preview-car">
+                <div class="preview-car-body"></div>
+                <div class="preview-car-top"></div>
+                <div class="preview-car-wheel preview-car-wheel-front"></div>
+                <div class="preview-car-wheel preview-car-wheel-rear"></div>
+              </div>
+              <div class="preview-mlo">
+                <div class="preview-mlo-block preview-mlo-block-a"></div>
+                <div class="preview-mlo-block preview-mlo-block-b"></div>
+                <div class="preview-mlo-block preview-mlo-block-c"></div>
+              </div>
+              <div class="preview-script">
+                <div class="preview-script-line wide"></div>
+                <div class="preview-script-line"></div>
+                <div class="preview-script-line"></div>
+                <div class="preview-script-line short"></div>
+              </div>
+            </div>
+            <div class="generated-preview-meta">
+              <strong id="preview-title">Resource Preview</strong>
+              <p id="preview-summary">JS resource package preview with starter config, command hook, and interaction points.</p>
+              <p id="preview-coords">Coords: x 441.12, y -981.41, z 30.69, h 91.0</p>
+            </div>
+          </div>
+          <pre id="output-panel">Pick a category, enter an idea, and generate a professional build concept.</pre>
+          <div class="download-actions">
+            <button class="button button-primary" id="download-js-zip" type="button">Download JS Zip</button>
+            <button class="button button-secondary" id="download-coords" type="button">Download Coords File</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer home-reference-footer">
+      <p>FiveM AI frontend connected to your local generation backend.</p>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
